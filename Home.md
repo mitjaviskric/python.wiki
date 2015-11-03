@@ -1,1 +1,1 @@
-Welcome to the python wiki!
+Python je zakon
